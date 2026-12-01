@@ -1,21 +1,59 @@
-MIT License
+VENTURI-CFD
+Copyright (c) 2026 Universidade Estadual Paulista "Júlio de Mesquita Filho" - UNESP
+Todos os direitos reservados. / All rights reserved.
 
-Copyright (c) 2025-2026 Eduardo Mariola Shouga Mendes
+Programa de computador registrado no Instituto Nacional da Propriedade
+Industrial (INPI), Processo nº BR 51 2026 010795-4, nos termos da
+Lei nº 9.609/1998.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+  Título:          VENTURI-CFD
+  Titular:         Universidade Estadual Paulista "Júlio de Mesquita Filho" - UNESP
+  Autores:         Eduardo Mariola Shouga Mendes
+                   Henrique Antonio Mendonça Faria
+  Data de criação: 30/07/2026
+  Certificado expedido em 17/11/2026, válido por 50 anos a partir de 01/01/2027.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+-------------------------------------------------------------------------------
+PORTUGUÊS
+-------------------------------------------------------------------------------
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+O código-fonte deste repositório é disponibilizado publicamente apenas para
+consulta, leitura e verificação acadêmica dos resultados publicados.
+
+Sem autorização prévia e por escrito da UNESP, é vedado:
+  (a) copiar, reproduzir, modificar ou criar obras derivadas do programa;
+  (b) distribuir, sublicenciar, vender ou disponibilizar o programa a terceiros;
+  (c) usar o programa, no todo ou em parte, para fins comerciais.
+
+Pedidos de licenciamento ou de uso devem ser encaminhados à Agência UNESP de
+Inovação (AUIN): auin@unesp.br.
+
+Trabalhos acadêmicos que se baseiem no modelo ou nos resultados devem citar os
+autores e o registro INPI acima.
+
+O PROGRAMA É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIAS DE
+QUALQUER TIPO. EM NENHUMA HIPÓTESE OS AUTORES OU O TITULAR SERÃO RESPONSÁVEIS
+POR DANOS DECORRENTES DO USO DO PROGRAMA.
+
+-------------------------------------------------------------------------------
+ENGLISH
+-------------------------------------------------------------------------------
+
+The source code in this repository is made publicly available for reading,
+reference and academic verification of the published results only.
+
+Without prior written authorization from UNESP, you may not:
+  (a) copy, reproduce, modify or create derivative works of the software;
+  (b) distribute, sublicense, sell or otherwise make the software available
+      to third parties;
+  (c) use the software, in whole or in part, for commercial purposes.
+
+Licensing or usage requests should be sent to the UNESP Innovation Agency
+(AUIN): auin@unesp.br.
+
+Academic work building on the model or results must cite the authors and the
+INPI registration above.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL THE AUTHORS OR THE RIGHTS HOLDER BE LIABLE FOR ANY DAMAGES ARISING FROM
+THE USE OF THE SOFTWARE.

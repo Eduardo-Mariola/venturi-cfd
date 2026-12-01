@@ -152,4 +152,8 @@ As figuras dos solvers Python estão em [`results/python/`](results/python/) e a
 
 ## ⚖️ Licença e nota acadêmica
 
-Distribuído sob a [Licença MIT](LICENSE.txt). Este repositório integra pesquisa de Iniciação Científica em andamento (PIBIC/UNESP); ao reutilizar o modelo ou os resultados, credite o autor e cite a apresentação no EJONS 19th International Congress (IKSAD Institute, 2026).
+O **VENTURI-CFD** é programa de computador registrado no Instituto Nacional da Propriedade Industrial (INPI), processo **BR 51 2026 010795-4** (Lei 9.609/1998). Titular: **UNESP** (Universidade Estadual Paulista "Júlio de Mesquita Filho"). Autores: Eduardo Mariola Shouga Mendes e Henrique Antonio Mendonça Faria.
+
+**Todos os direitos reservados.** O código é público apenas para consulta, leitura e verificação acadêmica; cópia, modificação, redistribuição ou uso comercial exigem autorização prévia e por escrito da UNESP. Pedidos de licenciamento: Agência UNESP de Inovação (AUIN), auin@unesp.br. Veja o [LICENSE.txt](LICENSE.txt).
+
+Este repositório integra pesquisa de Iniciação Científica em andamento (PIBIC/UNESP); ao reutilizar o modelo ou os resultados, cite os autores, o registro INPI e a apresentação no EJONS 19th International Congress (IKSAD Institute, 2026).

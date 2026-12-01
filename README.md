@@ -152,4 +152,8 @@ Figures from the Python solvers are in [`results/python/`](results/python/), and
 
 ## ⚖️ License & academic note
 
-Released under the [MIT License](LICENSE.txt). This repository is part of ongoing undergraduate research (PIBIC/UNESP); if you build on the model or results, please credit the author and cite the EJONS 19th International Congress (IKSAD Institute, 2026) presentation.
+**VENTURI-CFD** is registered software at the Brazilian National Institute of Industrial Property (INPI), process **BR 51 2026 010795-4** (Law 9.609/1998). Rights holder: **UNESP** (Universidade Estadual Paulista "Júlio de Mesquita Filho"). Authors: Eduardo Mariola Shouga Mendes and Henrique Antonio Mendonça Faria.
+
+**All rights reserved.** The code is public for reading, reference and academic verification only; copying, modifying, redistributing or commercial use requires prior written authorization from UNESP. Licensing requests: UNESP Innovation Agency (AUIN), auin@unesp.br. See [LICENSE.txt](LICENSE.txt).
+
+This repository is part of ongoing undergraduate research (PIBIC/UNESP); if you build on the model or results, please cite the authors, the INPI registration and the EJONS 19th International Congress (IKSAD Institute, 2026) presentation.
